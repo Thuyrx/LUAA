@@ -1,0 +1,3 @@
+local mapa = {
+    {teste}
+}
